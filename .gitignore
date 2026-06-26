@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Veri ve eğitilen modeller repoda tutulmaz
+data/*.csv
+models/*/
+models/current.txt
+models/prediction_log.jsonl
+
+.pytest_cache/
+.DS_Store
